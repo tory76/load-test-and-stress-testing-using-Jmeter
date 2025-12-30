@@ -35,7 +35,64 @@
 <img width="1903" height="683" alt="image" src="https://github.com/user-attachments/assets/4fbc3c0d-aeba-44b0-ad32-8700f4484b48" />
 <img width="1724" height="620" alt="image" src="https://github.com/user-attachments/assets/582e9bc6-80c2-405e-98d7-764ae9f86b6e" />
 <img width="1393" height="419" alt="image" src="https://github.com/user-attachments/assets/2ac2d466-331c-4958-b345-f0e637556761" />
+
+### Load test is not successful as actual throughput ≠ expected throughput
+
 ## Stress test
 <img width="1863" height="608" alt="image" src="https://github.com/user-attachments/assets/2ebd0db6-5c29-492b-8353-3f6617623cca" />
 <img width="1877" height="663" alt="image" src="https://github.com/user-attachments/assets/1e2372a4-b3cf-4441-b620-c5654ad3c6ee" />
+
+ # Booking API Performance Testing Using JMeter
+ ## Project Overview
+
+This project contains performance testing for the Booking API using Apache JMeter.
+Both Load Testing and Stress Testing were performed to analyze the system’s behavior under different traffic volumes.
+
+### Tools & Technologies
+
+1.Apache JMeter 5.6+
+
+2.Java JDK 8+
+
+3.Git & GitHub
+
+4.Microsoft Excel / LibreOffice
+
+### Prerequisites
+Tool          | Version     
+------------- | ----------- 
+Java JDK      | 8 or higher 
+Apache JMeter | 5.6+        
+Git           | Latest      
+
+### How to Run the Test
+### Step-1: Open Test Plan
+jmeter
+
+Open the file:
+booking.jmx
+
+Step-2: Run Load Test
+jmeter -n -t booking.jmx -l loadtest.jtl -e -o LoadReport
+
+### Take screenshots of:
+
+1.Request Summary
+
+2.Statistics Table
+
+3.Load Test Excel Sheet
+
+Then delete:
+
+### Step-3: Run Stress Test
+jmeter -n -t booking.jmx -l stresstest.jtl -e -o StressReport
+
+dmoney.jtl
+HTMLReport/
+
+
+
+
+
 
