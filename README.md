@@ -92,7 +92,8 @@ dmoney.jtl
 HTMLReport/
 
 
-
+### This performance testing identifies system stability, bottlenecks, and breaking points of the Booking API.
+### The reports provide insight into response times, throughput, and error rates under increasing loads.
 
 
 
